@@ -22,8 +22,3 @@ A modern finance dashboard built with React.
 ## ▶️ Run Locally
 npm install
 npm run dev
-
-## 📸 Preview
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
